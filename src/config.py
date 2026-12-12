@@ -27,3 +27,6 @@ CLASS_NAMES = {
     3: "dog_bark", 4: "drilling", 5: "engine_idling",
     6: "gun_shot", 7: "jackhammer", 8: "siren", 9: "street_music",
 }
+
+# --- Kandidat parameter Gaussian NB ---
+GNB_VAR_SMOOTHING = [1e-9, 1e-8, 1e-7]
