@@ -1,0 +1,53 @@
+ANALISIS KESALAHAN: knn_S2_fold
+
+Data uji: 1622 klip, salah: 719
+
+Pasangan kelas paling sering tertukar:
+  drilling <-> jackhammer: 107 kesalahan
+  children_playing <-> street_music: 57 kesalahan
+  air_conditioner <-> engine_idling: 56 kesalahan
+  air_conditioner <-> street_music: 49 kesalahan
+  air_conditioner <-> jackhammer: 43 kesalahan
+
+Perbandingan fitur per pasangan (seluruh klip).
+d = selisih rata-rata / simpangan baku gabungan; d < 0,5 = banyak tumpang tindih.
+
+drilling vs jackhammer
+  centroid_mean   3426.574 vs  2998.770   d = 0.37
+  zcr_mean           0.249 vs     0.193   d = 0.45
+  rms_mean           0.077 vs     0.073   d = 0.07
+  rms_std            0.021 vs     0.012   d = 0.58
+  centroid_std     297.078 vs   250.524   d = 0.23
+  mfcc1_mean      -134.957 vs  -114.042   d = 0.28
+
+children_playing vs street_music
+  centroid_mean   1955.188 vs  1687.823   d = 0.48
+  zcr_mean           0.105 vs     0.085   d = 0.43
+  rms_mean           0.033 vs     0.071   d = 0.82
+  rms_std            0.015 vs     0.025   d = 0.51
+  centroid_std     332.224 vs   299.872   d = 0.18
+  mfcc1_mean      -286.554 vs  -218.516   d = 0.70
+
+air_conditioner vs engine_idling
+  centroid_mean   1903.751 vs  1733.808   d = 0.20
+  zcr_mean           0.088 vs     0.067   d = 0.35
+  rms_mean           0.058 vs     0.096   d = 0.48
+  rms_std            0.012 vs     0.012   d = 0.00
+  centroid_std     234.058 vs   171.203   d = 0.31
+  mfcc1_mean      -226.638 vs  -205.047   d = 0.18
+
+air_conditioner vs street_music
+  centroid_mean   1903.751 vs  1687.823   d = 0.28
+  zcr_mean           0.088 vs     0.085   d = 0.06
+  rms_mean           0.058 vs     0.071   d = 0.25
+  rms_std            0.012 vs     0.025   d = 0.69
+  centroid_std     234.058 vs   299.872   d = 0.30
+  mfcc1_mean      -226.638 vs  -218.516   d = 0.08
+
+air_conditioner vs jackhammer
+  centroid_mean   1903.751 vs  2998.770   d = 1.09
+  zcr_mean           0.088 vs     0.193   d = 1.10
+  rms_mean           0.058 vs     0.073   d = 0.37
+  rms_std            0.012 vs     0.012   d = 0.03
+  centroid_std     234.058 vs   250.524   d = 0.08
+  mfcc1_mean      -226.638 vs  -114.042   d = 1.25

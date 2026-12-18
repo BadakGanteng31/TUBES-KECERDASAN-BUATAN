@@ -1,0 +1,41 @@
+model,skenario,kelas,f1
+Gaussian NB,S1,air_conditioner,0.2679900744416873
+Gaussian NB,S1,car_horn,0.2803738317757009
+Gaussian NB,S1,children_playing,0.40804597701149425
+Gaussian NB,S1,dog_bark,0.6010362694300518
+Gaussian NB,S1,drilling,0.5393939393939394
+Gaussian NB,S1,engine_idling,0.3089430894308943
+Gaussian NB,S1,gun_shot,0.6075949367088608
+Gaussian NB,S1,jackhammer,0.6063348416289592
+Gaussian NB,S1,siren,0.6072874493927125
+Gaussian NB,S1,street_music,0.5198237885462555
+Gaussian NB,S2,air_conditioner,0.27989821882951654
+Gaussian NB,S2,car_horn,0.288
+Gaussian NB,S2,children_playing,0.4759036144578313
+Gaussian NB,S2,dog_bark,0.5905707196029777
+Gaussian NB,S2,drilling,0.5422740524781341
+Gaussian NB,S2,engine_idling,0.4080604534005038
+Gaussian NB,S2,gun_shot,0.55
+Gaussian NB,S2,jackhammer,0.6287128712871287
+Gaussian NB,S2,siren,0.6509803921568628
+Gaussian NB,S2,street_music,0.5462962962962963
+K-NN,S1,air_conditioner,0.3028571428571429
+K-NN,S1,car_horn,0.25
+K-NN,S1,children_playing,0.5973025048169557
+K-NN,S1,dog_bark,0.6624203821656051
+K-NN,S1,drilling,0.43243243243243246
+K-NN,S1,engine_idling,0.5413105413105413
+K-NN,S1,gun_shot,0.8130081300813008
+K-NN,S1,jackhammer,0.5612244897959183
+K-NN,S1,siren,0.7197231833910035
+K-NN,S1,street_music,0.5360824742268041
+K-NN,S2,air_conditioner,0.3735632183908046
+K-NN,S2,car_horn,0.3225806451612903
+K-NN,S2,children_playing,0.6031746031746031
+K-NN,S2,dog_bark,0.6748466257668712
+K-NN,S2,drilling,0.42685851318944845
+K-NN,S2,engine_idling,0.6179401993355482
+K-NN,S2,gun_shot,0.7906976744186046
+K-NN,S2,jackhammer,0.5077720207253886
+K-NN,S2,siren,0.7278688524590164
+K-NN,S2,street_music,0.5471264367816092
