@@ -30,3 +30,8 @@ CLASS_NAMES = {
 
 # --- Kandidat parameter Gaussian NB ---
 GNB_VAR_SMOOTHING = [1e-9, 1e-8, 1e-7]
+
+# --- Kandidat parameter K-NN ---
+KNN_K = [1, 3, 5, 7, 9, 11, 15, 21, 31]       # k ganjil supaya voting jarang seri
+KNN_METRIK = ["euclidean", "manhattan"]        # cara menghitung jarak
+KNN_BOBOT = ["uniform", "distance"]            # uniform: tiap tetangga 1 suara; distance: makin dekat makin berat
