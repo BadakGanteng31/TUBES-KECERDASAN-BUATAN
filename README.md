@@ -3,8 +3,13 @@
 Perbandingan **Gaussian Naïve Bayes** dan **K-NN** pada dataset UrbanSound8K, dengan evaluasi bebas kebocoran data (pembagian per fold dibandingkan dengan pembagian acak).
 
 Tugas Besar Kecerdasan Buatan, Teknik Komputer, Telkom University.
+
 Dosen: Dr. Budhi Irawan, S.Si., M.T.
-Anggota: Deftrian Wicaksana, Yosafat Adventio.
+
+Anggota:
+
+- Deftrian Dwi Wicaksana (101032400244)
+- Yosafat Adventio Djentoe (101032400030)
 
 ## Tujuan
 
@@ -12,6 +17,11 @@ Anggota: Deftrian Wicaksana, Yosafat Adventio.
 2. Membandingkan Gaussian NB dan K-NN pada 4 skenario (2 himpunan fitur x 2 cara pembagian data).
 3. Menunjukkan pengaruh kebocoran data: klip dari rekaman yang sama bisa jatuh ke data latih dan uji bila data dibagi acak.
 4. Menganalisis kelas yang sering tertukar.
+
+## Tautan
+
+- Laporan: [Laporan_TubesAI_Kel.1](https://telkomuniversityofficial-my.sharepoint.com/:w:/g/personal/deftriandwiwicaksana_student_telkomuniversity_ac_id/cQqV72dz-i78QqEWw2wSEnhHEgUDj_whgrKkfI_I7zkFcDBWFw)
+- Video presentasi: menyusul
 
 ## Dataset
 
@@ -86,6 +96,7 @@ python src/bandingkan.py
 python src/analisis_kesalahan.py --prediksi reports/prediksi_gnb_S1_fold.csv --nama gnb_S1_fold
 python src/analisis_kesalahan.py --prediksi reports/prediksi_knn_S2_fold.csv --nama knn_S2_fold
 ```
+Versi yang dipakai: Python 3.14.7, scikit-learn 1.10.0, NumPy 2.5.5, pandas 3.1.2, Matplotlib 3.11.2, librosa 1.0.1.
 
 `features.csv` sudah ada di repo, jadi `knn.py` dan `bandingkan.py` bisa langsung dijalankan tanpa dataset audio.
 
@@ -145,7 +156,5 @@ Detail ada di `reports/analisis_kesalahan_knn_*.txt`.
 
 ## Kontribusi anggota
 
-Pembagian kerja kode dilakukan berurutan. Bagian di bawah diisi sesuai riwayat commit saat pengerjaan selesai.
-
-- **Deftrian Wicaksana**: Bagian A (lihat daftar di atas).
-- **Yosafat Adventio**: Bagian B: K-NN dan tuning parameter (`src/knn.py`), perbandingan model dan analisis kebocoran data (`src/bandingkan.py`), analisis kesalahan K-NN, notebook Colab.
+- **Deftrian Dwi Wicaksana** (Bagian A): konfigurasi proyek, eksplorasi data, ekstraksi 32 fitur, pembagian data, fungsi evaluasi, Gaussian Naïve Bayes, skrip analisis kesalahan dan hasilnya untuk Gaussian NB, README.
+- **Yosafat Adventio Djentoe** (Bagian B): K-NN dan penyetelan parameter, perbandingan model, analisis kebocoran data, hasil analisis kesalahan K-NN, notebook Colab, pembaruan README.
